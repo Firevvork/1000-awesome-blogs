@@ -1,3 +1,5 @@
+
+
 # 1000-Awesome-Blogs 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 > A delightful list of blogs, about startups, code, design, life, hope to bring inspiration for you!
@@ -35,7 +37,7 @@ Please take a quick gander at the [contribution guidelines](https://github.com/F
 - [Solly's Blog](https://blogthedata.com/) - personal blog of Solly, a GIS developer.
 - [CSS in Real Life](https://css-irl.info/) - about CSS, which is considered the most beautiful language in the web by the writer.
 - [Raul Jordan's Blog](https://rauljordan.com/) - personal blog of Jordan, one of the maintainers of the Ethereum blockchain protocol, love writing Go and Rust.
-- [Jason Eckert's Blog](https://jasoneckert.github.io/) - personal blog of Eckert, a grandfater who loves programming.
+- [Jason Eckert's Blog](https://jasoneckert.github.io/) - personal blog of Eckert, a grandfather who loves programming.
 
 ### design
 
